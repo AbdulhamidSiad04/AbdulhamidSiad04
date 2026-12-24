@@ -1,22 +1,22 @@
-## Hi there 👋
-I’m Abdulhamid Siad 
+# Abdulhamid Siad
 
-I’m a **Computer Engineering Technology** student at **NAIT** (Edmonton, AB), building projects that combine **software and hardware**.
+Computer Engineering Technologist (NAIT, 2026) focused on **embedded firmware and hardware**. I write bare-metal C on STM32, design PCBs in KiCad, and take boards from breadboard prototype to assembled and working. Based in Edmonton, AB, and open to relocating.
 
-## What I do
-* Build projects using C# with SQL Server, designing databases in SSMS and connecting them to real apps.
-* Create clean HTML/CSS/JavaScript UIs and deliver complete features like CRUD, data queries, and basic analysis.
+### Featured projects
 
-## What I’m studying
-* Software: Built apps in C# using ASP.NET, ADO.NET, and Entity Framework, with simple HTML/CSS/JavaScript UIs.
+| Project | What it is | Built with |
+|---|---|---|
+| [DriveShield](https://github.com/AbdulhamidSiad04/DriveShield_Fleet_Monitor) | OBD-II fleet device that flags harsh braking, rapid acceleration and sharp cornering, with a live web dashboard. NAIT capstone, 2-person team. | STM32G0B1, CAN, IMU, KiCad, ASP.NET Core |
+| [STM32 Fitness Tracker](https://github.com/AbdulhamidSiad04/stm32-fitness-watch) | Step counter taken from breadboard to a custom PCB assembled by JLCPCB. All firmware bare-metal, no HAL. | STM32G031, I2C, ADC + DMA, KiCad |
+| [Vaccine Monitor](https://github.com/AbdulhamidSiad04/vaccine-monitor) | Battery-powered fridge monitor that alarms outside the 2 to 8 °C vaccine range, on a custom 4-layer PCB. | STM32G031, TMP117, SPI display, KiCad |
 
-* Databases: Designed SQL Server/SSMS databases, TABLE scripts and queries, and handled data validation/cleaning on both the server side and client side.
+### Skills
 
-* Hardware, Embedded & Automation: Designed and built circuits, measured and troubleshot real hardware, and worked on embedded systems, instrumentation labs and PLC automations.
+- **Embedded:** C, STM32 (ARM Cortex-M0+), register-level drivers, interrupts, timers, DMA, ADC
+- **Protocols:** CAN, OBD-II, I2C, SPI, UART, MQTT
+- **Hardware:** KiCad schematic and PCB layout, JLCPCB assembly, soldering, board bring-up, oscilloscope, logic analyzer
+- **Software:** C#, ASP.NET Core, SQL Server, Python, JavaScript, Git, Linux
 
-## What I’m currently working on
-### Energy Usage Tracker
-A  project that tracks energy usage for a home or room and stores it in a SQL Server database (**Energy_Usage_Tracker**).
+### Contact
 
-**The Goal:**
-* Help Alberta households cut confusion and avoidable costs from the deregulated energy market by tracking usage over time and turning it into clear trends and simple summaries, so it’s easier to spot waste and make better plan choices.
+[LinkedIn](https://www.linkedin.com/in/abdulhamidsiad/)
