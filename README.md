@@ -19,4 +19,4 @@ Computer Engineering Technologist (NAIT, 2026) focused on **embedded firmware an
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/abdulhamidsiad/)
+[LinkedIn](https://www.linkedin.com/in/abdulhamidsiad/) · [abdulhamidsiad@gmail.com](mailto:abdulhamidsiad@gmail.com)
